@@ -70,7 +70,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
     <div class="txt">
       <span class="kick">Developer · Designer · Salem</span>
       <h1>Hi, I'm <span>Sri Varshan.</span></h1>
-      <p class="role">I build with AI, web and Zoho apps, and design with a photographer's eye for colour.</p>
+      <p class="role">I build with AI, web and Zoho apps, and create visual designs people remember.</p>
       <p class="loc">From Salem · working in Coimbatore, Tamil Nadu</p>
       <div class="btns">
         <a class="btn main" href="#projects">See my projects</a>
@@ -82,11 +82,11 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
       <div class="disc" aria-hidden="true"></div>
       <img src="me.webp" srcset="me-sm.webp 640w, me.webp 900w" sizes="(max-width:760px) 78vw, 460px" alt="Sri Varshan in a peach shirt and glasses" width="900" height="911">
       <span class="tag t1">AI builder</span>
-      <span class="tag t2">Colour grader</span>
+      <span class="tag t2">Visual designer</span>
     </div>
   </div>
 </header>
-<div class="band" aria-hidden="true"><div>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span></div></div>
+<div class="band" aria-hidden="true"><div>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span></div></div>
 
 <style>
 .about .wrap>div{max-width:760px}
@@ -186,8 +186,8 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 <section class="design" id="design">
   <div class="wrap">
     <div>
-      <h2>Design &amp; colour</h2>
-      <p>I trained in visual communication: layout, sequencing, green-screen work, short-film making and colour grading. Now I bring that eye to thumbnails, posters and the interfaces I build.</p>
+      <h2>Design &amp; creative tools</h2>
+      <p>I trained in visual communication: layout, sequencing, green-screen work and short-film making. Now I bring that design eye to everything I make, from graphics to the interfaces I build.</p>
       <div class="chips" id="dchips"></div>
     </div>
     <div>
@@ -244,7 +244,7 @@ footer .wrap{border-top:1px solid color-mix(in srgb,var(--bg) 20%,transparent);p
 <section class="contact" id="contact">
   <div class="wrap">
     <h2>Let's build something.</h2>
-    <p>Open to freelance work in AI chatbots, web apps and thumbnail design. The quickest way to reach me is email or LinkedIn.</p>
+    <p>Open to freelance work in AI chatbots, web apps and visual design. The quickest way to reach me is email or LinkedIn.</p>
     <div class="cl">
       <a href="mailto:varshan029sri@gmail.com"><small>Email</small><b>varshan029sri@gmail.com</b></a>
       <a href="https://www.linkedin.com/in/sri-varshan-m-674b90314"><small>LinkedIn</small><b>sri-varshan-m</b></a>
@@ -282,7 +282,7 @@ document.getElementById('projs').innerHTML=projs.map(p=>p.big?`<article class="p
 document.getElementById('projs').insertAdjacentHTML('afterend','<p style="font-size:13px;color:var(--soft);margin:12px 0 0">Project visuals are illustrations, not screenshots.</p>');
 const stack=[['AI & data','Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Generative AI'],['Web','Next.js, React, Node.js, TypeScript, Tailwind, Flask, SQLAlchemy'],['Zoho','Zoho Creator, Books, CRM, Deluge'],['Cloud & tools','Docker, AWS, Power BI, SQL, Git, API integration']];
 document.getElementById('stack').innerHTML=stack.map(([n,v])=>`<div class="bar"><label>${esc(n)}</label><span>${esc(v)}</span></div>`).join('');
-document.getElementById('dchips').innerHTML=['Photoshop','Illustrator','CorelDRAW','Premiere Pro','After Effects','Colour grading'].map(s=>`<span>${esc(s)}</span>`).join('');
+document.getElementById('dchips').innerHTML=['Photoshop','Illustrator','CorelDRAW','Premiere Pro','After Effects'].map(s=>`<span>${esc(s)}</span>`).join('');
 document.getElementById('wins').innerHTML=[['Winner, AI Innovation Challenge 2025','Chosen from 500+ entrants'],['Asters Achievement Award, AsterHacks 2025','Top team out of 300+ participants']].map(([t,d])=>`<div class="win"><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join('');
 document.getElementById('certs').innerHTML=[['AWS Certified Cloud Practitioner','Amazon Web Services','Nov 2025'],['Data Science & ML Workshop','Uptor','Sep 2025'],['Meta Ads 101','GUVI & HCL','Aug 2025'],['AI-Powered Power BI','Office Master','Aug 2025'],['Generative AI Productivity','Microsoft & LinkedIn','Sep 2024']].map(([t,i,d])=>`<div class="cert"><div><b>${esc(t)}</b><small>${esc(i)}</small></div><time>${esc(d)}</time></div>`).join('');
 document.getElementById('learn').innerHTML=['Large language models','RAG','Prompt engineering','MLOps & deployment'].map(s=>`<span>${esc(s)}</span>`).join('');
