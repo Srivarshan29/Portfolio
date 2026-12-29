@@ -3,290 +3,226 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sri Varshan portfolio</title>
-<meta name="description" content="Sri Varshan M: developer from Salem, Tamil Nadu, building with AI, web and Zoho apps. Projects include an AI Lawyer Assistant and Serene AI. Open for freelance work.">
-<meta name="claude:search" content="A personal portfolio website for a developer and visual designer from Salem, Tamil Nadu. Visitors read about his work in AI, web development and Zoho apps, browse his projects and design skills, and find ways to contact him. Warm terracotta and white one-page site with a cut-out portrait, a scrolling skills band and phone mock-ups of projects, like a personal resume or CV homepage.">
+<title>Sri Varshan · Developer &amp; designer</title>
+<meta name="claude:search" content="A dark, cinematic personal portfolio for a developer and designer from Salem, Tamil Nadu. Visitors see a large cut-out portrait, browse projects as poster cards that open detail panels, and read experience, awards, certifications and skills. Terracotta and gold on near-black, like a film or streaming homepage.">
+<meta name="description" content="Sri Varshan M: developer and designer from Salem. AI, web, Zoho and visual design projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--ink:light-dark(#1d1714,#f3ece6);--soft:light-dark(#5e534c,#bfb2a8);--clay:light-dark(#9a4320,#8f3d1e);--clay-ink:#fff7f0;--sun:#f2c14e;--line:light-dark(#eadfd6,#2e2622);--card:light-dark(#faf5f1,#1e1815);--accent:light-dark(#9a4320,#f2925f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0f0b09;--bg2:#1a1310;--card:#221914;--ink:#f6efe8;--soft:#bfb2a8;--clay:#c2582c;--clay2:#8f3d1e;--sun:#f2c14e;--line:#33271f}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Syne,Inter,sans-serif;line-height:1.05;margin:0}
-a{color:inherit}
+a{color:inherit}button{font:inherit;color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:28px}
-.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.scroll{overflow-x:auto}html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-nav{background:var(--clay);color:var(--clay-ink)}
-nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;min-height:60px}
-nav b{flex:none}
-nav b{font-family:Syne,sans-serif;font-size:20px}
-nav .links{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto}
-nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
-nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);outline:none}
-@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
-.hero{background:var(--clay);color:var(--clay-ink);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;min-height:min(86vh,720px)}
-.hero .txt{padding:56px 0 80px;position:relative;z-index:2}
-.hero .kick{display:inline-block;font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.22);margin-bottom:20px}
-.hero h1{font-size:clamp(48px,7.4vw,96px);font-weight:800;line-height:.98}
-.hero h1 span{color:var(--sun);display:block}
-.hero p.role{font-size:clamp(18px,2.2vw,22px);margin:22px 0 10px;max-width:34ch}
-.hero p.loc{margin:0 0 30px}
+nav{position:sticky;top:0;z-index:20;background:linear-gradient(#0f0b09f2,#0f0b0900)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+nav b{font-family:Syne,sans-serif;font-size:20px;flex:none}
+nav .links{display:flex;gap:2px;flex-wrap:nowrap;overflow-x:auto;margin-left:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:var(--soft)}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink);outline:none}
+.bill{position:relative;overflow:hidden;background:radial-gradient(70% 90% at 75% 40%,#5a2410 0%,var(--bg) 70%)}
+.bill .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px;align-items:end;min-height:min(80vh,680px)}
+.bill .txt{padding:40px 0 84px;position:relative;z-index:2}
+.bill h1{font-size:clamp(52px,8.5vw,112px);font-weight:800}
+.bill h1 span{display:block;color:var(--sun);font-size:.34em;letter-spacing:.12em;margin-top:14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 16px}
+.meta span{border:1px solid var(--line);padding:4px 12px;border-radius:999px;font-size:14px;color:var(--soft)}
+.lead{max-width:46ch;font-size:clamp(17px,1.9vw,19px);margin:0 0 26px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--clay-ink)}
-.btn.main{background:var(--sun);border-color:var(--sun);color:#2a1a0c}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:8px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.play{background:var(--ink);color:#120c09}
+.btn.info{background:#ffffff26;color:var(--ink)}
 .btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.stage{position:relative;align-self:stretch;display:flex;align-items:end;justify-content:center;min-height:420px}
-.stage .big{position:absolute;inset:6% -30% auto 8%;font-family:Syne,sans-serif;font-weight:800;font-size:clamp(70px,11vw,150px);line-height:.88;color:transparent;-webkit-text-stroke:2px rgba(255,247,240,.35);white-space:nowrap;user-select:none}
-.stage .disc{position:absolute;bottom:0;left:50%;width:min(92%,470px);aspect-ratio:1;border-radius:50%;background:var(--sun);transform:translate(-50%,22%)}
-.stage img{position:relative;width:min(100%,460px);height:auto;display:block}
-.stage .tag{position:absolute;z-index:2;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.stage .t1{left:2%;top:46%;transform:rotate(-6deg)}.stage .t3{left:6%;bottom:12%;transform:rotate(3deg);background:var(--clay);color:var(--clay-ink);border:2px solid var(--clay-ink)}.stage .t2{right:0;top:52%;transform:rotate(5deg);background:var(--clay-ink);color:#2a1a0c}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:0;min-height:0}.hero .txt{padding:32px 0 12px}.stage{min-height:0;padding-top:20px}.stage img{width:min(78%,330px)}.stage .big{display:none}.stage .t1{top:24%;left:0}.stage .t3{left:0;bottom:8%}.stage .t2{top:56%;right:0}}
-.band{background:#15110f;color:var(--sun);overflow:hidden;white-space:nowrap;padding:18px 0;font-family:Syne,sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,30px)}
-.band div{display:inline-block;animation:slide 32s linear infinite}
-.band span{margin:0 18px;color:#fff7f0;opacity:.5}
-@keyframes slide{to{transform:translateX(-50%)}}
+.portrait{position:relative;align-self:stretch;display:flex;align-items:end;justify-content:center}
+.portrait img{width:min(100%,480px);height:auto;display:block;position:relative;z-index:1;filter:drop-shadow(0 20px 40px #0009)}
+.portrait::before{content:"";position:absolute;bottom:0;left:50%;width:min(95%,500px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--clay) 0%,var(--clay2) 55%,transparent 70%);transform:translate(-50%,25%)}
+.bill::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,var(--bg));z-index:1;pointer-events:none}
+@media(max-width:760px){.bill .wrap{grid-template-columns:1fr;min-height:0}.bill .txt{padding:24px 0 8px}.portrait img{width:min(76%,320px)}}
 </style>
 <nav aria-label="Main">
   <div class="wrap">
     <b>Sri Varshan</b>
-    <div class="links scroll">
-      <a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#design">Design</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
-    </div>
+    <div class="links scroll"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
   </div>
 </nav>
-<header class="hero">
+<header class="bill">
   <div class="wrap">
     <div class="txt">
-      <span class="kick">Developer · Designer · Salem</span>
-      <h1>Hi, I'm <span>Sri Varshan.</span></h1>
-      <p class="role">I build with AI, web and Zoho apps, and create visual, graphic and creative designs people remember.</p>
-      <p class="loc">From Salem · working in Coimbatore, Tamil Nadu</p>
+      <h1>SRI VARSHAN<span>Developer &amp; designer</span></h1>
+      <div class="meta"><span>AI</span><span>Web apps</span><span>Zoho</span><span>Visual design</span><span>Salem · Coimbatore</span></div>
+      <p class="lead">I build AI that explains the law to everyday people, web apps and Zoho automations, and I design what people see.</p>
       <div class="btns">
-        <a class="btn main" href="#projects">See my projects</a>
-        <a class="btn" href="#contact">Get in touch</a>
+        <a class="btn play" href="#projects">See my projects</a>
+        <a class="btn info" href="#contact">Get in touch</a>
       </div>
     </div>
-    <div class="stage">
-      <div class="big" aria-hidden="true">BUILD<br>DESIGN<br>REPEAT</div>
-      <div class="disc" aria-hidden="true"></div>
-      <img src="me.webp" srcset="me-sm.webp 640w, me.webp 900w" sizes="(max-width:760px) 78vw, 460px" alt="Sri Varshan in a peach shirt and glasses" width="900" height="911">
-      <span class="tag t1">AI Agent Developer</span>
-      <span class="tag t2">Visual designer</span>
-      <span class="tag t3">Graphic &amp; creative design</span>
-    </div>
+    <div class="portrait"><img src="me.webp" srcset="me-sm.webp 640w, me.webp 900w" sizes="(max-width:760px) 76vw, 480px" alt="Sri Varshan in a peach shirt and glasses" width="900" height="911"></div>
   </div>
 </header>
-<div class="band" aria-hidden="true"><div>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span></div></div>
 
 <style>
-.about .wrap>div{max-width:760px}
-.about p{font-size:17px;color:var(--soft);max-width:62ch}
-.about p strong{color:var(--ink)}
-.about img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px;max-width:620px}
-.facts div{border-top:3px solid var(--accent);padding-top:10px}
-.facts b{display:block;font-family:Syne,sans-serif;font-size:22px;color:var(--ink)}
-.facts span{font-size:14px;color:var(--soft)}
-@media(max-width:760px){.about .wrap{grid-template-columns:1fr;gap:28px}.facts{grid-template-columns:1fr 1fr}}
+main section{padding:44px 0}
+.row-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px}
+.row-h h2{font-size:clamp(24px,3vw,32px)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:thin}
+.rail>*{scroll-snap-align:start;flex:none}
+.poster{width:260px;aspect-ratio:2/3;border-radius:12px;border:0;padding:0;cursor:pointer;position:relative;overflow:hidden;text-align:left;transition:transform .25s}
+.poster:hover,.poster:focus-visible{transform:translateY(-6px) scale(1.02);outline:2px solid var(--sun);outline-offset:3px}
+.poster .art{position:absolute;inset:0;display:grid;place-items:center;font-family:Syne,sans-serif;font-weight:800;font-size:120px;color:#ffffff30}
+.poster .cap{position:absolute;left:0;right:0;bottom:0;padding:16px;background:linear-gradient(transparent,#000c 55%)}
+.poster h3{font-size:24px;font-weight:800}
+.poster small{display:block;color:#e8ddd4;margin-top:6px;font-size:13px}
+.poster .rib{position:absolute;top:12px;left:12px;background:#000b;color:#fff;font-weight:600;font-size:12px;padding:4px 8px;border-radius:4px}
+.ctrl{display:flex;gap:8px}
+.ctrl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.note{font-size:13px;color:var(--soft);margin:0}
 </style>
-<section class="about" id="about">
+<main>
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.svc div{border-radius:14px;padding:24px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--clay)}
+.svc h3{font-size:20px;margin:0 0 8px}
+.svc p{margin:0;color:var(--soft);font-size:15px}
+.svc b{display:block;font-family:Syne,sans-serif;font-size:14px;color:var(--sun);margin-bottom:12px}
+</style>
+<section id="services">
   <div class="wrap">
-    <div>
-      <h2>About me</h2>
-      <p>I'm a <strong>B.Tech graduate in Artificial Intelligence and Data Science</strong> from Dhirajlal Gandhi College of Technology (2022–2026). Today I work as a <strong>developer at a product company that is a Zoho Premium Partner</strong>, building client solutions in Zoho apps.</p>
-      <p>My heart is in AI. I'm building a legal AI assistant that explains the law to everyday people in their own language. Before code, I trained in visual communication, so I care how things look as much as how they work.</p>
-      <div class="facts">
-        <div><b>AI &amp; DS</b><span>B.Tech degree</span></div>
-        <div><b>2</b><span>Hackathon wins</span></div>
-        <div><b>Zoho</b><span>Current role</span></div>
-      </div>
+    <div class="row-h"><h2>What I offer</h2></div>
+    <div class="svc">
+      <div><h3>AI chatbots &amp; agents</h3><p>Assistants that answer questions and get tasks done, built with modern AI models.</p></div>
+      <div><h3>Web apps</h3><p>Fast, responsive web apps with Next.js, React and Flask.</p></div>
+      <div><h3>Zoho solutions</h3><p>Custom apps, workflows and reports across Zoho CRM, Creator, Books and Analytics, automated with Deluge.</p></div>
+      <div><h3>Visual design</h3><p>Graphics and creative design in Photoshop, Illustrator and CorelDRAW.</p></div>
     </div>
   </div>
 </section>
-
-<style>
-.work{background:var(--card)}
-.jobs{display:grid;gap:16px}
-.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:24px;background:var(--bg);border:1px solid var(--line);border-radius:16px}
-.job .when{color:var(--accent);font-weight:600;font-size:15px}
-.job h3{font-size:22px;margin-bottom:4px}
-.job .at{color:var(--soft);margin:0 0 10px}
-.job ul{margin:0;padding-left:18px;color:var(--soft)}
-@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}}
-</style>
-<section class="work" id="work">
-  <div class="wrap">
-    <h2>Experience</h2>
-    <div class="jobs" id="jobs"></div>
-  </div>
-</section>
-
-<style>
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
-.proj{border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
-.proj.big{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:12px 32px;align-items:center}
-.proj.big .info{display:flex;flex-direction:column;gap:12px;padding-top:34px}
-.mock{border-radius:14px;background:var(--card);border:1px solid var(--line);height:150px;padding:14px;display:flex;flex-direction:column;justify-content:center;gap:8px;transition:transform .3s}
-.proj:hover .mock{transform:translateY(-4px) rotate(-1deg)}
-.phone{width:210px;height:380px;margin:0 auto;border-radius:34px;background:#15110f;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(4deg);transition:transform .35s}
-.proj.big:hover .phone{transform:rotate(0) translateY(-6px)}
-.phone .scr{height:100%;border-radius:24px;background:#fff7f0;padding:16px 12px;display:flex;flex-direction:column;gap:9px;color:#1d1714;font-size:12px;line-height:1.35}
-.phone .notch{width:70px;height:8px;border-radius:8px;background:#15110f;margin:-6px auto 6px}
-.bub{max-width:85%;padding:8px 10px;border-radius:12px}
-.bub.u{align-self:flex-end;background:var(--clay);color:#fff7f0;border-bottom-right-radius:4px}
-.bub.a{background:#efe4db;border-bottom-left-radius:4px}
-.bub.a b{display:block;font-size:11px;color:#9a4320}
-.stamp{position:absolute;top:22px;left:26px;border:2px solid currentColor;padding:2px 10px;font-family:Syne,sans-serif;font-weight:800;font-size:13px;transform:rotate(6deg);border-radius:4px;color:var(--clay-ink);z-index:2}
-.mood{display:flex;gap:8px;justify-content:center}.mood i{width:26px;height:26px;border-radius:50%;display:block}
-.mock small{text-align:center;color:var(--soft);font-size:13px}
-.browser{height:150px;border-radius:12px;border:1px solid var(--line);overflow:hidden;background:var(--card)}
-.browser .bar{height:22px;background:var(--line);display:flex;gap:5px;align-items:center;padding:0 9px}.browser .bar i{width:8px;height:8px;border-radius:50%;background:var(--soft);opacity:.5}
-.browser .pg{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:14px;height:calc(100% - 22px)}
-.browser .pg div{border-radius:8px;background:var(--clay)}.browser .pg div+div{background:var(--sun)}
-@media(max-width:700px){.proj.big{grid-template-columns:1fr}.phone{width:190px;height:330px}}
-.proj.big{grid-column:1/-1;background:var(--clay);color:var(--clay-ink);border:0}
-.proj.big p{color:var(--clay-ink)}
-.proj h3{font-size:22px}
-.proj p{margin:0;color:var(--soft)}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
-.proj.big .tags span{background:rgba(0,0,0,.18);border-color:transparent}
-.proj a.more{margin-top:auto;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
-.proj.big a.more{color:var(--clay-ink)}
-</style>
 <section id="projects">
   <div class="wrap">
-    <h2>Projects</h2>
-    <div class="grid" id="projs"></div>
+    <div class="row-h"><h2>Projects</h2><div class="ctrl"><button aria-label="Previous" data-rail="r1" data-d="-1">←</button><button aria-label="Next" data-rail="r1" data-d="1">→</button></div></div>
+    <div class="rail" id="r1"></div>
+    <p class="note">Tap a project for details and code. Poster art is illustration.</p>
   </div>
 </section>
 
 <style>
-.design{background:var(--clay);color:var(--clay-ink)}
-.design .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
-.design p{font-size:17px;max-width:58ch}
-.bars{display:grid;gap:14px}
-.bar label{display:flex;justify-content:space-between;font-weight:500;margin-bottom:6px}
-.bar i{display:block;height:10px;border-radius:99px;background:rgba(255,255,255,.18)}
-.bar i b{display:block;height:100%;border-radius:99px;background:var(--sun)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chips span{padding:8px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);font-size:14px}
-@media(max-width:760px){.design .wrap{grid-template-columns:1fr;gap:28px}}
+.job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.job .when{color:var(--sun);font-size:14px;font-weight:600;padding-top:3px}
+.job h3{font-size:20px;margin-bottom:4px}
+.job .at{color:var(--soft);margin:0 0 6px}
+.job p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:640px){.job{grid-template-columns:1fr;gap:4px}}
 </style>
-<section class="design" id="design">
+<section id="experience">
   <div class="wrap">
-    <div>
-      <h2>Design &amp; creative tools</h2>
-      <p>I trained in visual communication: layout, sequencing, green-screen work and short-film making. Now I bring that design eye to everything I make, from graphics to the interfaces I build.</p>
-      <div class="chips" id="dchips"></div>
-    </div>
-    <div>
-      <h3 style="font-size:22px;margin:8px 0 18px">Tech stack</h3>
-      <div class="bars" id="stack"></div>
-    </div>
+    <div class="row-h"><h2>Experience</h2></div>
+    <div id="jobs"></div>
   </div>
 </section>
 
 <style>
-.awards .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px}
-.awards h3{font-size:22px;margin-bottom:16px}
-.win{background:var(--clay);color:var(--clay-ink);border-radius:16px;padding:22px;margin-bottom:14px}
-.win b{display:block;font-family:Syne,sans-serif;font-size:22px;line-height:1.2;margin-bottom:6px}
-.win span{font-size:15px}
-.cert{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
-.cert b{font-weight:600}.cert small{display:block;color:var(--soft);font-size:14px}
-.cert time{color:var(--accent);font-weight:600;white-space:nowrap;font-size:14px}
-@media(max-width:760px){.awards .cols{grid-template-columns:1fr;gap:28px}}
+.top{display:flex;align-items:end;width:330px}
+.top .num{font-family:Syne,sans-serif;font-weight:800;font-size:170px;line-height:.8;color:var(--bg);-webkit-text-stroke:3px #6b5a4e;margin-right:-26px;flex:none}
+.top .card{width:220px;aspect-ratio:3/4;border-radius:12px;padding:18px;display:flex;flex-direction:column;justify-content:end;position:relative;z-index:1;color:#2a1a0c}
+.top .card h3{font-size:21px}
+.top .card small{font-weight:600;margin-top:8px;display:block}
+.cert{width:240px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;min-height:150px}
+.cert b{font-size:16px}.cert span{color:var(--soft);font-size:14px}.cert time{color:var(--sun);font-weight:600;font-size:14px;margin-top:auto}
 </style>
-<section class="awards" id="awards">
+<section id="awards">
   <div class="wrap">
-    <h2>Awards &amp; certifications</h2>
-    <div class="cols">
-      <div><h3>Awards</h3><div id="wins"></div></div>
-      <div><h3>Certifications</h3><div id="certs"></div></div>
-    </div>
+    <div class="row-h"><h2>Awards</h2></div>
+    <div class="rail" id="r2"></div>
+    <div class="row-h" style="margin-top:26px"><h2>Certifications</h2><div class="ctrl"><button aria-label="Previous" data-rail="r3" data-d="-1">←</button><button aria-label="Next" data-rail="r3" data-d="1">→</button></div></div>
+    <div class="rail" id="r3"></div>
   </div>
 </section>
 
 <style>
-.learn .row{display:flex;flex-wrap:wrap;gap:10px}
-.learn .row span{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:500}
+.genres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.genre{border-radius:14px;padding:22px;background:var(--card);border:1px solid var(--line)}
+.genre h3{font-size:20px;margin-bottom:12px}
+.genre div{display:flex;flex-wrap:wrap;gap:6px}
+.genre span{font-size:14px;padding:6px 12px;border-radius:999px;background:#ffffff12}
 </style>
-<section class="learn">
+<section id="skills">
   <div class="wrap">
-    <h2>Learning now</h2>
-    <div class="row" id="learn"></div>
+    <div class="row-h"><h2>Skills</h2></div>
+    <div class="genres" id="genres"></div>
   </div>
 </section>
+</main>
 
 <style>
-.contact{background:var(--ink);color:var(--bg)}
-.contact h2{font-size:clamp(34px,5.5vw,60px)}
-.contact p{max-width:52ch;opacity:.8;font-size:17px}
-.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:30px}
-.cl a{display:block;padding:20px;border-radius:16px;border:1px solid color-mix(in srgb,var(--bg) 25%,transparent);text-decoration:none}
-.cl a:hover,.cl a:focus-visible{background:color-mix(in srgb,var(--bg) 8%,transparent);outline:none}
-.cl small{display:block;opacity:.7;font-size:14px}
-.cl b{font-size:17px;overflow-wrap:anywhere}
-footer{background:var(--ink);color:var(--bg);opacity:.95;padding:0 0 36px;font-size:14px}
-footer .wrap{border-top:1px solid color-mix(in srgb,var(--bg) 20%,transparent);padding-top:20px;opacity:.7}
+.end{padding:90px 0 70px;text-align:center;background:radial-gradient(60% 80% at 50% 100%,#5a2410,var(--bg) 70%)}
+.end h2{font-size:clamp(40px,7vw,84px);font-weight:800}
+.end h2 span{color:var(--sun)}
+.end p{color:var(--soft);max-width:48ch;margin:16px auto 30px}
+.cl{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cl a{min-height:48px;display:inline-flex;align-items:center;padding:0 20px;border-radius:8px;background:#ffffff1a;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.cl a:first-child{background:var(--ink);color:#120c09}
+footer{color:var(--soft);font-size:14px;text-align:center;padding:0 0 30px}
 </style>
-<section class="contact" id="contact">
+<section class="end" id="contact">
   <div class="wrap">
-    <h2>Let's build something.</h2>
-    <p>Open to freelance work in AI chatbots, web apps and visual design. The quickest way to reach me is email or LinkedIn.</p>
+    <h2>Let's work <span>together.</span></h2>
+    <p>Open to freelance work in AI chatbots, web apps and visual design.</p>
     <div class="cl">
-      <a href="mailto:varshan029sri@gmail.com"><small>Email</small><b>varshan029sri@gmail.com</b></a>
-      <a href="https://www.linkedin.com/in/sri-varshan-m-674b90314"><small>LinkedIn</small><b>sri-varshan-m</b></a>
-      <a href="https://github.com/Srivarshan29"><small>GitHub</small><b>Srivarshan29</b></a>
+      <a href="mailto:varshan029sri@gmail.com">varshan029sri@gmail.com</a>
+      <a href="https://www.linkedin.com/in/sri-varshan-m-674b90314">LinkedIn</a>
+      <a href="https://github.com/Srivarshan29">GitHub</a>
     </div>
   </div>
 </section>
-<footer><div class="wrap">© 2026 Sri Varshan M · Salem, Tamil Nadu</div></footer>
+<footer>© 2026 Sri Varshan M · Salem, Tamil Nadu</footer>
+
+<style>
+dialog{border:0;padding:0;background:var(--bg2);color:var(--ink);border-radius:16px;width:min(720px,calc(100% - 24px));max-height:calc(100% - 24px)}
+dialog::backdrop{background:#000b}
+.m-art{height:200px;position:relative}
+.m-art h2{position:absolute;left:24px;bottom:18px;font-size:clamp(28px,5vw,42px);font-weight:800;text-shadow:0 2px 20px #000a}
+.m-body{padding:22px 24px 26px}
+.m-body p{color:var(--soft)}
+.m-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#000a;cursor:pointer;font-size:20px;z-index:2}
+.m-tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 20px}.m-tags span{font-size:13px;padding:5px 10px;border-radius:999px;background:#ffffff14}
+</style>
+<dialog id="modal"><button class="m-close" aria-label="Close">✕</button><div id="m-in"></div></dialog>
 
 <script>
 {
+const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const jobs=[
- {when:'Present',role:'Developer',at:'Product company · Zoho Premium Partner, Coimbatore',pts:['Build client requirements as solutions in Zoho apps','Write business logic and automations in Deluge, such as syncing invoices between Zoho Books and Zoho CRM']},
- {when:'Aug 2025',role:'Full Stack Intern',at:'Edureka',pts:['Built production-ready MERN applications']},
- {when:'Aug – Sep 2024',role:'Data Scientist Intern',at:'Stack Queue',pts:['Built ML models for predictive analytics on user–product interaction','Ran anomaly detection and root-cause analysis, and shared findings with stakeholders']},
- {when:'Aug – Sep 2024',role:'Data Analyst (Python) Intern',at:'Mikrosun Technology',pts:['Designed interactive dashboards to track KPIs','Cleaned large datasets and presented trends with Matplotlib and Seaborn']}
-];
-document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.role)}</h3><p class="at">${esc(j.at)}</p><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`).join('');
-const projs=[
- {big:1,t:'AI Lawyer Assistant',d:'A legal assistant that helps everyday people understand the law in their own language: AI chat, legal research, compliance checks, document handling and legal form generation. In active development.',tags:['Next.js 15','React 19','TypeScript','Tailwind','Flask','SQLAlchemy'],url:'https://github.com/Srivarshan29/ai-lawyer-assistant-pro',link:'View code on GitHub'},
- {k:'serene',t:'Serene AI',d:'A Dockerized mental health app using the Google Gemini API, with mood tracking and neurofeedback.',tags:['Docker','Gemini API','Python','React','Flask'],url:'https://github.com/Srivarshan29/-Serene_AI',link:'View code'},
- {k:'btc',t:'Bitcoin model & trading dashboard',d:'Forecasts market trends with LSTM and Random Forest models, with VaR and Sharpe ratio monitoring for risk.',tags:['Python','TensorFlow','XGBoost','Plotly','Flask'],url:'https://github.com/Srivarshan29/Bit-Coin-Model',link:'View code'},
- {k:'trend',t:'Trend Pulse AI',d:'An AI project exploring trends, published on my GitHub.',tags:['AI','Python'],url:'https://github.com/Srivarshan29/Trend-Pulse-AI',link:'View code'},
- {k:'web',t:'Personal portfolio',d:'My earlier portfolio site, deployed on Vercel.',tags:['Web','Vercel'],url:'https://portfolio-three-drab-96.vercel.app/',link:'Visit site'}
-];
-const mk={
- serene:`<div class="mock"><small>How are you feeling today?</small><div class="mood"><i style="background:#f2c14e"></i><i style="background:#e07a4a"></i><i style="background:#9a4320"></i><i style="background:#7fb2a8"></i><i style="background:#5e534c"></i></div></div>`,
- btc:`<div class="mock"><svg viewBox="0 0 200 80" preserveAspectRatio="none" style="width:100%;height:90px"><polyline fill="none" stroke="#e07a4a" stroke-width="3" points="0,62 20,55 40,58 60,40 80,46 100,30 120,36 140,20 160,26 180,12 200,16"/><polyline fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 4" points="0,60 50,52 100,38 150,28 200,18"/></svg><small>Forecast vs price</small></div>`,
- trend:`<div class="mock"><div style="display:flex;align-items:end;gap:8px;height:90px;justify-content:center">${[40,65,50,80,95,70].map((h,i)=>`<i style="display:block;width:22px;height:${h}%;border-radius:6px 6px 0 0;background:${i==4?'#e07a4a':'#f2c14e'}"></i>`).join('')}</div><small>Trend signals</small></div>`,
- web:`<div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="pg"><div></div><div></div></div></div>`
+const P={
+ lawyer:{t:'AI Lawyer Assistant',rib:'In development',g:'linear-gradient(160deg,#c2582c,#5a2410)',art:'⚖',sub:'Legal tech · AI',d:'A legal assistant that helps everyday people understand the law in their own language: AI chat, legal research, compliance checks, document handling and legal form generation.',tags:['Next.js 15','React 19','TypeScript','Tailwind','Flask','SQLAlchemy'],url:'https://github.com/Srivarshan29/ai-lawyer-assistant-pro'},
+ serene:{t:'Serene AI',g:'linear-gradient(160deg,#7fb2a8,#20403b)',art:'◐',sub:'Mental health · AI',d:'A Dockerized mental health app using the Google Gemini API, with mood tracking and neurofeedback.',tags:['Docker','Gemini API','Python','React','Flask'],url:'https://github.com/Srivarshan29/-Serene_AI'},
+ btc:{t:'Bitcoin Model',g:'linear-gradient(160deg,#f2c14e,#7a4b0c)',art:'₿',sub:'Finance · ML',d:'Forecasts market trends with LSTM and Random Forest models, with VaR and Sharpe ratio monitoring for risk.',tags:['Python','TensorFlow','XGBoost','Plotly','Flask'],url:'https://github.com/Srivarshan29/Bit-Coin-Model'},
+ trend:{t:'Trend Pulse AI',g:'linear-gradient(160deg,#e07a4a,#3b1a10)',art:'∿',sub:'Data · AI',d:'An AI project exploring trends, published on GitHub.',tags:['AI','Python'],url:'https://github.com/Srivarshan29/Trend-Pulse-AI'}
 };
-const phone=`<div class="phone" aria-hidden="true"><div class="scr"><div class="notch"></div><div class="bub u">What can I do if my landlord keeps my deposit?</div><div class="bub a"><b>AI Lawyer</b>Here is what the law says, in simple words, with the sections to read.</div><div class="bub u">Explain in Tamil</div><div class="bub a"><b>AI Lawyer</b>சரி, எளிமையா சொல்றேன்…</div></div></div>`;
-document.getElementById('projs').innerHTML=projs.map(p=>p.big?`<article class="proj big"><span class="stamp">IN DEVELOPMENT</span><div class="info"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="more" href="${esc(p.url)}">${esc(p.link)} →</a></div>${phone}</article>`:`<article class="proj">${mk[p.k]||''}<h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="more" href="${esc(p.url)}">${esc(p.link)} →</a></article>`).join('');
-document.getElementById('projs').insertAdjacentHTML('afterend','<p style="font-size:13px;color:var(--soft);margin:12px 0 0">Project visuals are illustrations, not screenshots.</p>');
-const stack=[['AI & data','Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Generative AI'],['Web','Next.js, React, Node.js, TypeScript, Tailwind, Flask, SQLAlchemy'],['Zoho','Zoho Creator, Books, CRM, Deluge'],['Cloud & tools','Docker, AWS, Power BI, SQL, Git, API integration']];
-document.getElementById('stack').innerHTML=stack.map(([n,v])=>`<div class="bar"><label>${esc(n)}</label><span>${esc(v)}</span></div>`).join('');
-document.getElementById('dchips').innerHTML=['Photoshop','Illustrator','CorelDRAW','Premiere Pro','After Effects'].map(s=>`<span>${esc(s)}</span>`).join('');
-document.getElementById('wins').innerHTML=[['Winner, AI Innovation Challenge 2025','Chosen from 500+ entrants'],['Asters Achievement Award, AsterHacks 2025','Top team out of 300+ participants']].map(([t,d])=>`<div class="win"><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join('');
-document.getElementById('certs').innerHTML=[['AWS Certified Cloud Practitioner','Amazon Web Services','Nov 2025'],['Data Science & ML Workshop','Uptor','Sep 2025'],['Meta Ads 101','GUVI & HCL','Aug 2025'],['AI-Powered Power BI','Office Master','Aug 2025'],['Generative AI Productivity','Microsoft & LinkedIn','Sep 2024']].map(([t,i,d])=>`<div class="cert"><div><b>${esc(t)}</b><small>${esc(i)}</small></div><time>${esc(d)}</time></div>`).join('');
-document.getElementById('learn').innerHTML=['Large language models','RAG','Prompt engineering','MLOps & deployment'].map(s=>`<span>${esc(s)}</span>`).join('');
+$('r1').innerHTML=Object.entries(P).map(([k,p])=>`<button class="poster" data-open="${k}" style="background:${p.g}"><div class="art" aria-hidden="true">${esc(p.art)}</div>${p.rib?`<span class="rib">${esc(p.rib)}</span>`:''}<div class="cap"><h3>${esc(p.t)}</h3><small>${esc(p.sub)}</small></div></button>`).join('');
+$('jobs').innerHTML=[
+ ['Present','Developer','Product company · Zoho Premium Partner, Coimbatore','Builds client solutions in Zoho apps and automations in Deluge, such as syncing invoices between Zoho Books and Zoho CRM.'],
+ ['Aug 2025','Full Stack Intern','Edureka','Built production-ready MERN applications.'],
+ ['Aug – Sep 2024','Data Scientist Intern','Stack Queue','ML models for predictive analytics, anomaly detection and root-cause analysis.'],
+ ['Aug – Sep 2024','Data Analyst (Python) Intern','Mikrosun Technology','KPI dashboards, cleaning large datasets, Matplotlib and Seaborn.'],
+ ['2022 – 2026','B.Tech, AI & Data Science','Dhirajlal Gandhi College of Technology, Salem','']
+].map(([w,r,a,d])=>`<div class="job"><div class="when">${esc(w)}</div><div><h3>${esc(r)}</h3><p class="at">${esc(a)}</p>${d?`<p>${esc(d)}</p>`:''}</div></div>`).join('');
+$('r2').innerHTML=[['Winner, AI Innovation Challenge 2025','Chosen from 500+ entrants','#f2c14e'],['Asters Achievement Award, AsterHacks 2025','Top team of 300+','#e07a4a']].map(([t,d,c],i)=>`<div class="top"><span class="num" aria-hidden="true">${i+1}</span><div class="card" style="background:${c}"><h3>${esc(t)}</h3><small>${esc(d)}</small></div></div>`).join('');
+$('r3').innerHTML=[['AWS Certified Cloud Practitioner','Amazon Web Services','Nov 2025'],['Data Science & ML Workshop','Uptor','Sep 2025'],['Meta Ads 101','GUVI & HCL','Aug 2025'],['AI-Powered Power BI','Office Master','Aug 2025'],['Generative AI Productivity','Microsoft & LinkedIn','Sep 2024']].map(([t,i,d])=>`<div class="cert"><b>${esc(t)}</b><span>${esc(i)}</span><time>${esc(d)}</time></div>`).join('');
+$('genres').innerHTML=[['AI & data','Python Pandas NumPy Scikit-learn TensorFlow XGBoost Generative-AI'],['Web','Next.js React Node.js TypeScript Tailwind Flask'],['Zoho','CRM Creator Books Analytics Deluge'],['Design','Photoshop Illustrator CorelDRAW Premiere-Pro After-Effects'],['Cloud & tools','Docker AWS Power-BI SQL Git']].map(([g,l])=>`<div class="genre"><h3>${esc(g)}</h3><div>${l.split(' ').map(x=>`<span>${esc(x.replace(/-/g,' '))}</span>`).join('')}</div></div>`).join('');
+document.addEventListener('click',e=>{const r=e.target.closest('[data-rail]');if(r){const el=$(r.dataset.rail);el.scrollBy({left:+r.dataset.d*el.clientWidth*.8,behavior:'smooth'});}});
+const modal=$('modal');
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(!o)return;const p=P[o.dataset.open];
+ $('m-in').innerHTML=`<div class="m-art" style="background:${p.g}"><h2>${esc(p.t)}</h2></div><div class="m-body"><p>${esc(p.d)}</p><div class="m-tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="btn play" href="${esc(p.url)}">View code ▸</a></div>`;
+ try{modal.showModal()}catch(_){modal.setAttribute('open','')}});
+modal.querySelector('.m-close').addEventListener('click',()=>modal.close());
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
 }
 </script>
 <script data-goatcounter="https://srivarshan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
