@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sri Varshan · Developer &amp; designer</title>
-<meta name="claude:search" content="A dark, cinematic personal portfolio for a developer and designer from Salem, Tamil Nadu. Visitors see a large cut-out portrait, browse projects as poster cards that open detail panels, and read experience, awards, certifications and skills. Terracotta and gold on near-black, like a film or streaming homepage.">
+<meta name="claude:search" content="A dark, cinematic personal portfolio for a developer and designer from Salem, Tamil Nadu. Visitors see a large cut-out portrait, browse projects as poster cards that open detail panels, and read experience, awards, certifications and skills. Terracotta and gold on near-black with floating tags, a scrolling skills band and a visit counter, like a film or streaming homepage.">
 <meta name="description" content="Sri Varshan M: developer and designer from Salem. AI, web, Zoho and visual design projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -28,6 +28,8 @@ nav b{font-family:Syne,sans-serif;font-size:20px;flex:none}
 nav .links{display:flex;gap:2px;flex-wrap:nowrap;overflow-x:auto;margin-left:auto}
 nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;color:var(--soft)}
 nav .links a:hover,nav .links a:focus-visible{color:var(--ink);outline:none}
+.views{flex:none;display:none;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--sun);border:1px solid var(--line);border-radius:999px;padding:6px 10px}
+.views.on{display:inline-flex}.views svg{width:15px;height:15px}
 .bill{position:relative;overflow:hidden;background:radial-gradient(70% 90% at 75% 40%,#5a2410 0%,var(--bg) 70%)}
 .bill .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px;align-items:end;min-height:min(80vh,680px)}
 .bill .txt{padding:40px 0 84px;position:relative;z-index:2}
@@ -44,12 +46,26 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);outline:none}
 .portrait{position:relative;align-self:stretch;display:flex;align-items:end;justify-content:center}
 .portrait img{width:min(100%,480px);height:auto;display:block;position:relative;z-index:1;filter:drop-shadow(0 20px 40px #0009)}
 .portrait::before{content:"";position:absolute;bottom:0;left:50%;width:min(95%,500px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--clay) 0%,var(--clay2) 55%,transparent 70%);transform:translate(-50%,25%)}
+.tag{position:absolute;z-index:3;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;box-shadow:0 8px 20px #0007;animation:bob 4s ease-in-out infinite}
+.tag.t1{left:0;top:38%;background:var(--ink);color:#120c09;--r:-6deg}
+.tag.t2{right:0;top:55%;background:var(--sun);color:#2a1a0c;--r:5deg;animation-delay:-1.3s}
+.tag.t3{left:6%;bottom:10%;background:var(--clay);color:#fff;border:2px solid #fff6;--r:3deg;animation-delay:-2.6s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-10px) rotate(var(--r))}}
+@media(max-width:760px){.tag{font-size:12px;padding:6px 10px}.tag.t1{top:22%}.tag.t2{top:58%}.tag.t3{bottom:6%;left:0}}
+.band{background:var(--clay);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font-family:Syne,sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,30px);position:relative;z-index:2}
+.band div{display:inline-block;animation:slide 34s linear infinite}
+.band span{margin:0 18px;color:var(--sun)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 .bill::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,var(--bg));z-index:1;pointer-events:none}
 @media(max-width:760px){.bill .wrap{grid-template-columns:1fr;min-height:0}.bill .txt{padding:24px 0 8px}.portrait img{width:min(76%,320px)}}
 </style>
 <nav aria-label="Main">
   <div class="wrap">
     <b>Sri Varshan</b>
+    <span class="views" id="views" title="Total visits"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span id="vcount">0</span>&nbsp;visits</span>
     <div class="links scroll"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
   </div>
 </nav>
@@ -64,9 +80,10 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);outline:none}
         <a class="btn info" href="#contact">Get in touch</a>
       </div>
     </div>
-    <div class="portrait"><img src="me.webp" srcset="me-sm.webp 640w, me.webp 900w" sizes="(max-width:760px) 76vw, 480px" alt="Sri Varshan in a peach shirt and glasses" width="900" height="911"></div>
+    <div class="portrait"><span class="tag t1">AI Agent Developer</span><span class="tag t2">Visual designer</span><span class="tag t3">Graphic &amp; creative design</span><img src="me.webp" srcset="me-sm.webp 640w, me.webp 900w" sizes="(max-width:760px) 76vw, 480px" alt="Sri Varshan in a peach shirt and glasses" width="900" height="911"></div>
   </div>
 </header>
+<div class="band" aria-hidden="true"><div>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Visual design<span>/</span>Graphic design<span>/</span>Creative design<span>/</span></div></div>
 
 <style>
 main section{padding:44px 0}
@@ -223,6 +240,9 @@ document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if
  try{modal.showModal()}catch(_){modal.setAttribute('open','')}});
 modal.querySelector('.m-close').addEventListener('click',()=>modal.close());
 modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.12}):null;
+document.querySelectorAll('main section .wrap, .end .wrap').forEach(el=>{if(io){el.classList.add('rv');io.observe(el);}});
+fetch('https://srivarshan.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d&&d.count!=null){$('vcount').textContent=String(d.count);$('views').classList.add('on');}}).catch(()=>{});
 }
 </script>
 <script data-goatcounter="https://srivarshan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
