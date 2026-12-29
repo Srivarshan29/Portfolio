@@ -50,7 +50,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
   <div class="wrap">
     <b>Sri Varshan</b>
     <div class="links scroll">
-      <a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#design">Design</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#design">Design</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
     </div>
   </div>
 </nav>
@@ -88,7 +88,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
       <p>My heart is in AI. I'm building a legal AI assistant that explains the law to everyday people in their own language. Before code, I trained in visual communication, so I care how things look as much as how they work.</p>
       <div class="facts">
         <div><b>AI &amp; DS</b><span>B.Tech degree</span></div>
-        <div><b>2</b><span>Data internships</span></div>
+        <div><b>2</b><span>Hackathon wins</span></div>
         <div><b>Zoho</b><span>Current role</span></div>
       </div>
     </div>
@@ -159,6 +159,27 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 </section>
 
 <style>
+.awards .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px}
+.awards h3{font-size:22px;margin-bottom:16px}
+.win{background:var(--clay);color:var(--clay-ink);border-radius:16px;padding:22px;margin-bottom:14px}
+.win b{display:block;font-family:Syne,sans-serif;font-size:20px;line-height:1.2;margin-bottom:6px}
+.win span{opacity:.9;font-size:15px}
+.cert{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cert b{font-weight:600}.cert small{display:block;color:var(--soft);font-size:14px}
+.cert time{color:var(--clay);font-weight:600;white-space:nowrap;font-size:14px}
+@media(max-width:760px){.awards .cols{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="awards" id="awards">
+  <div class="wrap">
+    <h2>Awards &amp; certifications</h2>
+    <div class="cols">
+      <div><h3>Awards</h3><div id="wins"></div></div>
+      <div><h3>Certifications</h3><div id="certs"></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
 .learn .row{display:flex;flex-wrap:wrap;gap:10px}
 .learn .row span{padding:12px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:500}
 </style>
@@ -199,21 +220,25 @@ footer .wrap{border-top:1px solid color-mix(in srgb,var(--bg) 20%,transparent);p
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jobs=[
  {when:'Present',role:'Developer',at:'Product company · Zoho Premium Partner, Coimbatore',pts:['Build client requirements as solutions in Zoho apps','Write business logic and automations in Deluge, such as syncing invoices between Zoho Books and Zoho CRM']},
+ {when:'Aug 2025',role:'Full Stack Intern',at:'Edureka',pts:['Built production-ready MERN applications']},
  {when:'Aug – Sep 2024',role:'Data Scientist Intern',at:'Stack Queue',pts:['Built ML models for predictive analytics on user–product interaction','Ran anomaly detection and root-cause analysis, and shared findings with stakeholders']},
  {when:'Aug – Sep 2024',role:'Data Analyst (Python) Intern',at:'Mikrosun Technology',pts:['Designed interactive dashboards to track KPIs','Cleaned large datasets and presented trends with Matplotlib and Seaborn']}
 ];
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.role)}</h3><p class="at">${esc(j.at)}</p><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`).join('');
 const projs=[
  {big:1,t:'AI Lawyer Assistant',d:'A legal assistant that helps everyday people understand the law in their own language: AI chat, legal research, compliance checks, document handling and legal form generation. In active development.',tags:['Next.js 15','React 19','TypeScript','Tailwind','Flask','SQLAlchemy'],url:'https://github.com/Srivarshan29/ai-lawyer-assistant-pro',link:'View code on GitHub'},
+ {t:'Serene AI',d:'A Dockerized mental health app using the Google Gemini API, with mood tracking and neurofeedback.',tags:['Docker','Gemini API','Python','React','Flask'],url:'https://github.com/Srivarshan29/-Serene_AI',link:'View code'},
  {t:'Bitcoin model & trading dashboard',d:'Forecasts market trends with LSTM and Random Forest models, with VaR and Sharpe ratio monitoring for risk.',tags:['Python','TensorFlow','XGBoost','Plotly','Flask'],url:'https://github.com/Srivarshan29/Bit-Coin-Model',link:'View code'},
  {t:'Trend Pulse AI',d:'An AI project exploring trends, published on my GitHub.',tags:['AI','Python'],url:'https://github.com/Srivarshan29/Trend-Pulse-AI',link:'View code'},
  {t:'Personal portfolio',d:'My earlier portfolio site, deployed on Vercel.',tags:['Web','Vercel'],url:'https://portfolio-three-drab-96.vercel.app/',link:'Visit site'}
 ];
 document.getElementById('projs').innerHTML=projs.map(p=>`<article class="proj${p.big?' big':''}"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="more" href="${esc(p.url)}">${esc(p.link)} →</a></article>`).join('');
-const stack=[['AI & data','Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost'],['Web','Next.js, React, TypeScript, Tailwind, Flask, SQLAlchemy'],['Zoho','Zoho Creator, Books, CRM, Deluge'],['Data & tools','MySQL, SQLite, Plotly, Streamlit, Jupyter, VS Code, Git']];
+const stack=[['AI & data','Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Generative AI'],['Web','Next.js, React, Node.js, TypeScript, Tailwind, Flask, SQLAlchemy'],['Zoho','Zoho Creator, Books, CRM, Deluge'],['Cloud & tools','Docker, AWS, Power BI, SQL, Git, API integration']];
 document.getElementById('stack').innerHTML=stack.map(([n,v])=>`<div class="bar"><label>${esc(n)}</label><span style="opacity:.85">${esc(v)}</span></div>`).join('');
 document.getElementById('dchips').innerHTML=['Photoshop','Illustrator','CorelDRAW','Premiere Pro','After Effects','Colour grading'].map(s=>`<span>${esc(s)}</span>`).join('');
-document.getElementById('learn').innerHTML=['Large language models','RAG','Prompt engineering','MLOps & deployment','Docker'].map(s=>`<span>${esc(s)}</span>`).join('');
+document.getElementById('wins').innerHTML=[['Winner, AI Innovation Challenge 2025','Chosen from 500+ entrants'],['Asters Achievement Award, AsterHacks 2025','Top team out of 300+ participants']].map(([t,d])=>`<div class="win"><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join('');
+document.getElementById('certs').innerHTML=[['AWS Certified Cloud Practitioner','Amazon Web Services','Nov 2025'],['Data Science & ML Workshop','Uptor','Sep 2025'],['Meta Ads 101','GUVI & HCL','Aug 2025'],['AI-Powered Power BI','Office Master','Aug 2025'],['Generative AI Productivity','Microsoft & LinkedIn','Sep 2024']].map(([t,i,d])=>`<div class="cert"><div><b>${esc(t)}</b><small>${esc(i)}</small></div><time>${esc(d)}</time></div>`).join('');
+document.getElementById('learn').innerHTML=['Large language models','RAG','Prompt engineering','MLOps & deployment'].map(s=>`<span>${esc(s)}</span>`).join('');
 }
 </script>
 </body>
