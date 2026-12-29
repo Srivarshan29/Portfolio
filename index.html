@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--ink:light-dark(#1d1714,#f3ece6);--soft:light-dark(#5e534c,#bfb2a8);--clay:light-dark(#9a4320,#8f3d1e);--clay-ink:#fff7f0;--sun:#f2c14e;--line:light-dark(#eadfd6,#2e2622);--card:light-dark(#faf5f1,#1e1815)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--ink:light-dark(#1d1714,#f3ece6);--soft:light-dark(#5e534c,#bfb2a8);--clay:light-dark(#9a4320,#8f3d1e);--clay-ink:#fff7f0;--sun:#f2c14e;--line:light-dark(#eadfd6,#2e2622);--card:light-dark(#faf5f1,#1e1815);--accent:light-dark(#9a4320,#f2925f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -26,10 +26,11 @@ h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:28px}
 
 <style>
 nav{background:var(--clay);color:var(--clay-ink)}
-nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;min-height:60px;flex-wrap:wrap}
+nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;min-height:60px}
+nav b{flex:none}
 nav b{font-family:Syne,sans-serif;font-size:20px}
-nav .links{display:flex;gap:4px;flex-wrap:wrap}
-nav .links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
+nav .links{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
 nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);outline:none}
 @media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
 .hero{background:var(--clay);color:var(--clay-ink);padding:24px 0 0}
@@ -71,12 +72,12 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 </header>
 
 <style>
-.about .wrap{max-width:900px}
+.about .wrap>div{max-width:760px}
 .about p{font-size:17px;color:var(--soft);max-width:62ch}
 .about p strong{color:var(--ink)}
 .about img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px;max-width:620px}
-.facts div{border-top:3px solid var(--clay);padding-top:10px}
+.facts div{border-top:3px solid var(--accent);padding-top:10px}
 .facts b{display:block;font-family:Syne,sans-serif;font-size:22px;color:var(--ink)}
 .facts span{font-size:14px;color:var(--soft)}
 @media(max-width:760px){.about .wrap{grid-template-columns:1fr;gap:28px}.facts{grid-template-columns:1fr 1fr}}
@@ -100,7 +101,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 .work{background:var(--card)}
 .jobs{display:grid;gap:16px}
 .job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:24px;background:var(--bg);border:1px solid var(--line);border-radius:16px}
-.job .when{color:var(--clay);font-weight:600;font-size:15px}
+.job .when{color:var(--accent);font-weight:600;font-size:15px}
 .job h3{font-size:22px;margin-bottom:4px}
 .job .at{color:var(--soft);margin:0 0 10px}
 .job ul{margin:0;padding-left:18px;color:var(--soft)}
@@ -114,11 +115,11 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 </section>
 
 <style>
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
 .proj{border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
 .proj.big{grid-column:1/-1;background:var(--clay);color:var(--clay-ink);border:0}
 .proj.big p{color:var(--clay-ink)}
-.proj h3{font-size:24px}
+.proj h3{font-size:22px}
 .proj p{margin:0;color:var(--soft)}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
@@ -142,7 +143,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 .bar i{display:block;height:10px;border-radius:99px;background:rgba(255,255,255,.18)}
 .bar i b{display:block;height:100%;border-radius:99px;background:var(--sun)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chips span{padding:8px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);font-size:15px}
+.chips span{padding:8px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);font-size:14px}
 @media(max-width:760px){.design .wrap{grid-template-columns:1fr;gap:28px}}
 </style>
 <section class="design" id="design">
@@ -153,7 +154,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
       <div class="chips" id="dchips"></div>
     </div>
     <div>
-      <h3 style="font-size:22px;margin-bottom:18px">Tech stack</h3>
+      <h3 style="font-size:22px;margin:8px 0 18px">Tech stack</h3>
       <div class="bars" id="stack"></div>
     </div>
   </div>
@@ -163,11 +164,11 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 .awards .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px}
 .awards h3{font-size:22px;margin-bottom:16px}
 .win{background:var(--clay);color:var(--clay-ink);border-radius:16px;padding:22px;margin-bottom:14px}
-.win b{display:block;font-family:Syne,sans-serif;font-size:20px;line-height:1.2;margin-bottom:6px}
+.win b{display:block;font-family:Syne,sans-serif;font-size:22px;line-height:1.2;margin-bottom:6px}
 .win span{font-size:15px}
 .cert{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
 .cert b{font-weight:600}.cert small{display:block;color:var(--soft);font-size:14px}
-.cert time{color:var(--clay);font-weight:600;white-space:nowrap;font-size:14px}
+.cert time{color:var(--accent);font-weight:600;white-space:nowrap;font-size:14px}
 @media(max-width:760px){.awards .cols{grid-template-columns:1fr;gap:28px}}
 </style>
 <section class="awards" id="awards">
@@ -182,7 +183,7 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 
 <style>
 .learn .row{display:flex;flex-wrap:wrap;gap:10px}
-.learn .row span{padding:12px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:500}
+.learn .row span{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:500}
 </style>
 <section class="learn">
   <div class="wrap">
