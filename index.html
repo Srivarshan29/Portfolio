@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sri Varshan portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a developer and visual designer from Salem, Tamil Nadu. Visitors read about his work in AI, web development and Zoho apps, browse his projects and design skills, and find ways to contact him. Warm terracotta and white one-page site with a portrait photo, like a personal resume or CV homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110f);--ink:light-dark(#1d1714,#f3ece6);--soft:light-dark(#5e534c,#bfb2a8);--clay:light-dark(#b4532a,#9c4422);--clay-ink:#fff7f0;--sun:#f2c14e;--line:light-dark(#eadfd6,#2e2622);--card:light-dark(#faf5f1,#1e1815)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:28px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--clay);color:var(--clay-ink)}
+nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Syne,sans-serif;font-size:20px}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav .links a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
+nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);outline:none}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+.hero{background:var(--clay);color:var(--clay-ink);padding:24px 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
+.hero .txt{padding:40px 0 72px}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800}
+.hero h1 span{color:var(--sun)}
+.hero p.role{font-size:clamp(18px,2.2vw,22px);margin:22px 0 10px;max-width:34ch}
+.hero p.loc{opacity:.85;margin:0 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--clay-ink)}
+.btn.main{background:var(--sun);border-color:var(--sun);color:#2a1a0c}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.photo{align-self:stretch;display:flex;align-items:end}
+.photo{align-self:center;padding-bottom:48px;justify-self:end;width:min(100%,440px)}.photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-radius:24px;display:block;border:6px solid var(--sun)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:0}.hero .txt{padding:24px 0 36px}.photo{justify-self:start;width:min(100%,320px)}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <b>Sri Varshan</b>
+    <div class="links scroll">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#design">Design</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+<header class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Hi, I'm <span>Sri Varshan</span>.</h1>
+      <p class="role">Developer who builds with AI, web and Zoho apps, and designs with a photographer's eye for colour.</p>
+      <p class="loc">From Salem · working in Coimbatore, Tamil Nadu</p>
+      <div class="btns">
+        <a class="btn main" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="photo"><img src="photo.jpg" alt="Portrait of Sri Varshan in a peach shirt and glasses" width="750" height="1000"></div>
+  </div>
+</header>
+
+<style>
+.about .wrap{max-width:900px}
+.about p{font-size:17px;color:var(--soft);max-width:62ch}
+.about p strong{color:var(--ink)}
+.about img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px;display:block}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px;max-width:620px}
+.facts div{border-top:3px solid var(--clay);padding-top:10px}
+.facts b{display:block;font-family:Syne,sans-serif;font-size:22px;color:var(--ink)}
+.facts span{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr;gap:28px}.facts{grid-template-columns:1fr 1fr}}
+</style>
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About me</h2>
+      <p>I'm a <strong>B.Tech graduate in Artificial Intelligence and Data Science</strong> from Dhirajlal Gandhi College of Technology (2022–2026). Today I work as a <strong>developer at a product company that is a Zoho Premium Partner</strong>, building client solutions in Zoho apps.</p>
+      <p>My heart is in AI. I'm building a legal AI assistant that explains the law to everyday people in their own language. Before code, I trained in visual communication, so I care how things look as much as how they work.</p>
+      <div class="facts">
+        <div><b>AI &amp; DS</b><span>B.Tech degree</span></div>
+        <div><b>2</b><span>Data internships</span></div>
+        <div><b>Zoho</b><span>Current role</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--card)}
+.jobs{display:grid;gap:16px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:24px;background:var(--bg);border:1px solid var(--line);border-radius:16px}
+.job .when{color:var(--clay);font-weight:600;font-size:15px}
+.job h3{font-size:22px;margin-bottom:4px}
+.job .at{color:var(--soft);margin:0 0 10px}
+.job ul{margin:0;padding-left:18px;color:var(--soft)}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="work" id="work">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.proj{border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.proj.big{grid-column:1/-1;background:var(--clay);color:var(--clay-ink);border:0}
+.proj.big p{color:var(--clay-ink);opacity:.9}
+.proj h3{font-size:24px}
+.proj p{margin:0;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.proj.big .tags span{background:rgba(255,255,255,.14);border-color:transparent}
+.proj a.more{margin-top:auto;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.proj.big a.more{color:var(--sun)}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid" id="projs"></div>
+  </div>
+</section>
+
+<style>
+.design{background:var(--clay);color:var(--clay-ink)}
+.design .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.design p{opacity:.9;font-size:17px;max-width:58ch}
+.bars{display:grid;gap:14px}
+.bar label{display:flex;justify-content:space-between;font-weight:500;margin-bottom:6px}
+.bar i{display:block;height:10px;border-radius:99px;background:rgba(255,255,255,.18)}
+.bar i b{display:block;height:100%;border-radius:99px;background:var(--sun)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{padding:8px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.5);font-size:15px}
+@media(max-width:760px){.design .wrap{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="design" id="design">
+  <div class="wrap">
+    <div>
+      <h2>Design &amp; colour</h2>
+      <p>I trained in visual communication: layout, sequencing, green-screen work, short-film making and colour grading. Now I bring that eye to thumbnails, posters and the interfaces I build.</p>
+      <div class="chips" id="dchips"></div>
+    </div>
+    <div>
+      <h3 style="font-size:22px;margin-bottom:18px">Tech stack</h3>
+      <div class="bars" id="stack"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.learn .row{display:flex;flex-wrap:wrap;gap:10px}
+.learn .row span{padding:12px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:500}
+</style>
+<section class="learn">
+  <div class="wrap">
+    <h2>Learning now</h2>
+    <div class="row" id="learn"></div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg)}
+.contact h2{font-size:clamp(34px,5.5vw,60px)}
+.contact p{max-width:52ch;opacity:.8;font-size:17px}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:30px}
+.cl a{display:block;padding:20px;border-radius:16px;border:1px solid color-mix(in srgb,var(--bg) 25%,transparent);text-decoration:none}
+.cl a:hover,.cl a:focus-visible{background:color-mix(in srgb,var(--bg) 8%,transparent);outline:none}
+.cl small{display:block;opacity:.7;font-size:14px}
+.cl b{font-size:17px;overflow-wrap:anywhere}
+footer{background:var(--ink);color:var(--bg);opacity:.95;padding:0 0 36px;font-size:14px}
+footer .wrap{border-top:1px solid color-mix(in srgb,var(--bg) 20%,transparent);padding-top:20px;opacity:.7}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's build something.</h2>
+    <p>Open to freelance work in AI chatbots, web apps and thumbnail design. The quickest way to reach me is email or LinkedIn.</p>
+    <div class="cl">
+      <a href="mailto:varshan029sri@gmail.com"><small>Email</small><b>varshan029sri@gmail.com</b></a>
+      <a href="https://www.linkedin.com/in/sri-varshan-m-674b90314"><small>LinkedIn</small><b>sri-varshan-m</b></a>
+      <a href="https://github.com/Srivarshan29"><small>GitHub</small><b>Srivarshan29</b></a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Sri Varshan M · Salem, Tamil Nadu</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const jobs=[
+ {when:'Present',role:'Developer',at:'Product company · Zoho Premium Partner, Coimbatore',pts:['Build client requirements as solutions in Zoho apps','Write business logic and automations in Deluge, such as syncing invoices between Zoho Books and Zoho CRM']},
+ {when:'Aug – Sep 2024',role:'Data Scientist Intern',at:'Stack Queue',pts:['Built ML models for predictive analytics on user–product interaction','Ran anomaly detection and root-cause analysis, and shared findings with stakeholders']},
+ {when:'Aug – Sep 2024',role:'Data Analyst (Python) Intern',at:'Mikrosun Technology',pts:['Designed interactive dashboards to track KPIs','Cleaned large datasets and presented trends with Matplotlib and Seaborn']}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.role)}</h3><p class="at">${esc(j.at)}</p><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`).join('');
+const projs=[
+ {big:1,t:'AI Lawyer Assistant',d:'A legal assistant that helps everyday people understand the law in their own language: AI chat, legal research, compliance checks, document handling and legal form generation. In active development.',tags:['Next.js 15','React 19','TypeScript','Tailwind','Flask','SQLAlchemy'],url:'https://github.com/Srivarshan29/ai-lawyer-assistant-pro',link:'View code on GitHub'},
+ {t:'Bitcoin model & trading dashboard',d:'Forecasts market trends with LSTM and Random Forest models, with VaR and Sharpe ratio monitoring for risk.',tags:['Python','TensorFlow','XGBoost','Plotly','Flask'],url:'https://github.com/Srivarshan29/Bit-Coin-Model',link:'View code'},
+ {t:'Trend Pulse AI',d:'An AI project exploring trends, published on my GitHub.',tags:['AI','Python'],url:'https://github.com/Srivarshan29/Trend-Pulse-AI',link:'View code'},
+ {t:'Personal portfolio',d:'My earlier portfolio site, deployed on Vercel.',tags:['Web','Vercel'],url:'https://portfolio-three-drab-96.vercel.app/',link:'Visit site'}
+];
+document.getElementById('projs').innerHTML=projs.map(p=>`<article class="proj${p.big?' big':''}"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="more" href="${esc(p.url)}">${esc(p.link)} →</a></article>`).join('');
+const stack=[['AI & data','Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost'],['Web','Next.js, React, TypeScript, Tailwind, Flask, SQLAlchemy'],['Zoho','Zoho Creator, Books, CRM, Deluge'],['Data & tools','MySQL, SQLite, Plotly, Streamlit, Jupyter, VS Code, Git']];
+document.getElementById('stack').innerHTML=stack.map(([n,v])=>`<div class="bar"><label>${esc(n)}</label><span style="opacity:.85">${esc(v)}</span></div>`).join('');
+document.getElementById('dchips').innerHTML=['Photoshop','Illustrator','CorelDRAW','Premiere Pro','After Effects','Colour grading'].map(s=>`<span>${esc(s)}</span>`).join('');
+document.getElementById('learn').innerHTML=['Large language models','RAG','Prompt engineering','MLOps & deployment','Docker'].map(s=>`<span>${esc(s)}</span>`).join('');
+}
+</script>
+</body>
+</html>
