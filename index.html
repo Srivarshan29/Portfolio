@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sri Varshan portfolio</title>
 <meta name="description" content="Sri Varshan M: developer from Salem, Tamil Nadu, building with AI, web and Zoho apps. Projects include an AI Lawyer Assistant and Serene AI. Open for freelance work.">
-<meta name="claude:search" content="A personal portfolio website for a developer and visual designer from Salem, Tamil Nadu. Visitors read about his work in AI, web development and Zoho apps, browse his projects and design skills, and find ways to contact him. Warm terracotta and white one-page site with a portrait photo, like a personal resume or CV homepage.">
+<meta name="claude:search" content="A personal portfolio website for a developer and visual designer from Salem, Tamil Nadu. Visitors read about his work in AI, web development and Zoho apps, browse his projects and design skills, and find ways to contact him. Warm terracotta and white one-page site with a cut-out portrait, a scrolling skills band and phone mock-ups of projects, like a personal resume or CV homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -33,20 +33,29 @@ nav .links{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto}
 nav .links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
 nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);outline:none}
 @media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
-.hero{background:var(--clay);color:var(--clay-ink);padding:24px 0 0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
-.hero .txt{padding:40px 0 72px}
-.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800}
-.hero h1 span{color:var(--sun)}
+.hero{background:var(--clay);color:var(--clay-ink);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;min-height:min(86vh,720px)}
+.hero .txt{padding:56px 0 80px;position:relative;z-index:2}
+.hero .kick{display:inline-block;font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.22);margin-bottom:20px}
+.hero h1{font-size:clamp(48px,7.4vw,96px);font-weight:800;line-height:.98}
+.hero h1 span{color:var(--sun);display:block}
 .hero p.role{font-size:clamp(18px,2.2vw,22px);margin:22px 0 10px;max-width:34ch}
 .hero p.loc{margin:0 0 30px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--clay-ink)}
 .btn.main{background:var(--sun);border-color:var(--sun);color:#2a1a0c}
 .btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.photo{align-self:stretch;display:flex;align-items:end}
-.photo{align-self:center;padding-bottom:48px;justify-self:end;width:min(100%,340px)}.photo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-radius:24px;display:block;border:6px solid var(--sun)}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:0}.hero .txt{padding:24px 0 36px}.photo{justify-self:start;width:min(100%,250px)}}
+.stage{position:relative;align-self:stretch;display:flex;align-items:end;justify-content:center;min-height:420px}
+.stage .big{position:absolute;inset:6% -30% auto 8%;font-family:Syne,sans-serif;font-weight:800;font-size:clamp(70px,11vw,150px);line-height:.88;color:transparent;-webkit-text-stroke:2px rgba(255,247,240,.35);white-space:nowrap;user-select:none}
+.stage .disc{position:absolute;bottom:0;left:50%;width:min(92%,470px);aspect-ratio:1;border-radius:50%;background:var(--sun);transform:translate(-50%,22%)}
+.stage img{position:relative;width:min(100%,460px);height:auto;display:block}
+.stage .tag{position:absolute;z-index:2;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.stage .t1{left:4%;top:50%;transform:rotate(-6deg)}.stage .t2{right:0;top:52%;transform:rotate(5deg);background:var(--clay-ink);color:#2a1a0c}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:0;min-height:0}.hero .txt{padding:32px 0 12px}.stage{min-height:0;padding-top:20px}.stage img{width:min(78%,330px)}.stage .big{display:none}.stage .t1{top:24%;left:0}.stage .t2{top:56%;right:0}}
+.band{background:#15110f;color:var(--sun);overflow:hidden;white-space:nowrap;padding:18px 0;font-family:Syne,sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,30px)}
+.band div{display:inline-block;animation:slide 32s linear infinite}
+.band span{margin:0 18px;color:#fff7f0;opacity:.5}
+@keyframes slide{to{transform:translateX(-50%)}}
 </style>
 <nav aria-label="Main">
   <div class="wrap">
@@ -59,17 +68,25 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 <header class="hero">
   <div class="wrap">
     <div class="txt">
-      <h1>Hi, I'm <span>Sri Varshan</span>.</h1>
-      <p class="role">Developer who builds with AI, web and Zoho apps, and designs with a photographer's eye for colour.</p>
+      <span class="kick">Developer · Designer · Salem</span>
+      <h1>Hi, I'm <span>Sri Varshan.</span></h1>
+      <p class="role">I build with AI, web and Zoho apps, and design with a photographer's eye for colour.</p>
       <p class="loc">From Salem · working in Coimbatore, Tamil Nadu</p>
       <div class="btns">
         <a class="btn main" href="#projects">See my projects</a>
         <a class="btn" href="#contact">Get in touch</a>
       </div>
     </div>
-    <div class="photo"><img src="photo.jpg" alt="Portrait of Sri Varshan in a peach shirt and glasses" width="960" height="1280"></div>
+    <div class="stage">
+      <div class="big" aria-hidden="true">BUILD<br>DESIGN<br>REPEAT</div>
+      <div class="disc" aria-hidden="true"></div>
+      <img src="me.webp" srcset="me-sm.webp 640w, me.webp 900w" sizes="(max-width:760px) 78vw, 460px" alt="Sri Varshan in a peach shirt and glasses" width="900" height="911">
+      <span class="tag t1">AI builder</span>
+      <span class="tag t2">Colour grader</span>
+    </div>
   </div>
 </header>
+<div class="band" aria-hidden="true"><div>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span>AI chatbots<span>/</span>Web apps<span>/</span>Zoho automation<span>/</span>Thumbnails<span>/</span>Colour grading<span>/</span></div></div>
 
 <style>
 .about .wrap>div{max-width:760px}
@@ -116,7 +133,27 @@ nav .links a:hover,nav .links a:focus-visible{background:rgba(255,255,255,.15);o
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
-.proj{border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.proj{border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.proj.big{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:12px 32px;align-items:center}
+.proj.big .info{display:flex;flex-direction:column;gap:12px;padding-top:34px}
+.mock{border-radius:14px;background:var(--card);border:1px solid var(--line);height:150px;padding:14px;display:flex;flex-direction:column;justify-content:center;gap:8px;transition:transform .3s}
+.proj:hover .mock{transform:translateY(-4px) rotate(-1deg)}
+.phone{width:210px;height:380px;margin:0 auto;border-radius:34px;background:#15110f;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(4deg);transition:transform .35s}
+.proj.big:hover .phone{transform:rotate(0) translateY(-6px)}
+.phone .scr{height:100%;border-radius:24px;background:#fff7f0;padding:16px 12px;display:flex;flex-direction:column;gap:9px;color:#1d1714;font-size:12px;line-height:1.35}
+.phone .notch{width:70px;height:8px;border-radius:8px;background:#15110f;margin:-6px auto 6px}
+.bub{max-width:85%;padding:8px 10px;border-radius:12px}
+.bub.u{align-self:flex-end;background:var(--clay);color:#fff7f0;border-bottom-right-radius:4px}
+.bub.a{background:#efe4db;border-bottom-left-radius:4px}
+.bub.a b{display:block;font-size:11px;color:#9a4320}
+.stamp{position:absolute;top:22px;left:26px;border:2px solid currentColor;padding:2px 10px;font-family:Syne,sans-serif;font-weight:800;font-size:13px;transform:rotate(6deg);border-radius:4px;color:var(--clay-ink);z-index:2}
+.mood{display:flex;gap:8px;justify-content:center}.mood i{width:26px;height:26px;border-radius:50%;display:block}
+.mock small{text-align:center;color:var(--soft);font-size:13px}
+.browser{height:150px;border-radius:12px;border:1px solid var(--line);overflow:hidden;background:var(--card)}
+.browser .bar{height:22px;background:var(--line);display:flex;gap:5px;align-items:center;padding:0 9px}.browser .bar i{width:8px;height:8px;border-radius:50%;background:var(--soft);opacity:.5}
+.browser .pg{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;padding:14px;height:calc(100% - 22px)}
+.browser .pg div{border-radius:8px;background:var(--clay)}.browser .pg div+div{background:var(--sun)}
+@media(max-width:700px){.proj.big{grid-template-columns:1fr}.phone{width:190px;height:330px}}
 .proj.big{grid-column:1/-1;background:var(--clay);color:var(--clay-ink);border:0}
 .proj.big p{color:var(--clay-ink)}
 .proj h3{font-size:22px}
@@ -229,12 +266,20 @@ const jobs=[
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="when">${esc(j.when)}</div><div><h3>${esc(j.role)}</h3><p class="at">${esc(j.at)}</p><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`).join('');
 const projs=[
  {big:1,t:'AI Lawyer Assistant',d:'A legal assistant that helps everyday people understand the law in their own language: AI chat, legal research, compliance checks, document handling and legal form generation. In active development.',tags:['Next.js 15','React 19','TypeScript','Tailwind','Flask','SQLAlchemy'],url:'https://github.com/Srivarshan29/ai-lawyer-assistant-pro',link:'View code on GitHub'},
- {t:'Serene AI',d:'A Dockerized mental health app using the Google Gemini API, with mood tracking and neurofeedback.',tags:['Docker','Gemini API','Python','React','Flask'],url:'https://github.com/Srivarshan29/-Serene_AI',link:'View code'},
- {t:'Bitcoin model & trading dashboard',d:'Forecasts market trends with LSTM and Random Forest models, with VaR and Sharpe ratio monitoring for risk.',tags:['Python','TensorFlow','XGBoost','Plotly','Flask'],url:'https://github.com/Srivarshan29/Bit-Coin-Model',link:'View code'},
- {t:'Trend Pulse AI',d:'An AI project exploring trends, published on my GitHub.',tags:['AI','Python'],url:'https://github.com/Srivarshan29/Trend-Pulse-AI',link:'View code'},
- {t:'Personal portfolio',d:'My earlier portfolio site, deployed on Vercel.',tags:['Web','Vercel'],url:'https://portfolio-three-drab-96.vercel.app/',link:'Visit site'}
+ {k:'serene',t:'Serene AI',d:'A Dockerized mental health app using the Google Gemini API, with mood tracking and neurofeedback.',tags:['Docker','Gemini API','Python','React','Flask'],url:'https://github.com/Srivarshan29/-Serene_AI',link:'View code'},
+ {k:'btc',t:'Bitcoin model & trading dashboard',d:'Forecasts market trends with LSTM and Random Forest models, with VaR and Sharpe ratio monitoring for risk.',tags:['Python','TensorFlow','XGBoost','Plotly','Flask'],url:'https://github.com/Srivarshan29/Bit-Coin-Model',link:'View code'},
+ {k:'trend',t:'Trend Pulse AI',d:'An AI project exploring trends, published on my GitHub.',tags:['AI','Python'],url:'https://github.com/Srivarshan29/Trend-Pulse-AI',link:'View code'},
+ {k:'web',t:'Personal portfolio',d:'My earlier portfolio site, deployed on Vercel.',tags:['Web','Vercel'],url:'https://portfolio-three-drab-96.vercel.app/',link:'Visit site'}
 ];
-document.getElementById('projs').innerHTML=projs.map(p=>`<article class="proj${p.big?' big':''}"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="more" href="${esc(p.url)}">${esc(p.link)} →</a></article>`).join('');
+const mk={
+ serene:`<div class="mock"><small>How are you feeling today?</small><div class="mood"><i style="background:#f2c14e"></i><i style="background:#e07a4a"></i><i style="background:#9a4320"></i><i style="background:#7fb2a8"></i><i style="background:#5e534c"></i></div></div>`,
+ btc:`<div class="mock"><svg viewBox="0 0 200 80" preserveAspectRatio="none" style="width:100%;height:90px"><polyline fill="none" stroke="#e07a4a" stroke-width="3" points="0,62 20,55 40,58 60,40 80,46 100,30 120,36 140,20 160,26 180,12 200,16"/><polyline fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 4" points="0,60 50,52 100,38 150,28 200,18"/></svg><small>Forecast vs price</small></div>`,
+ trend:`<div class="mock"><div style="display:flex;align-items:end;gap:8px;height:90px;justify-content:center">${[40,65,50,80,95,70].map((h,i)=>`<i style="display:block;width:22px;height:${h}%;border-radius:6px 6px 0 0;background:${i==4?'#e07a4a':'#f2c14e'}"></i>`).join('')}</div><small>Trend signals</small></div>`,
+ web:`<div class="browser"><div class="bar"><i></i><i></i><i></i></div><div class="pg"><div></div><div></div></div></div>`
+};
+const phone=`<div class="phone" aria-hidden="true"><div class="scr"><div class="notch"></div><div class="bub u">What can I do if my landlord keeps my deposit?</div><div class="bub a"><b>AI Lawyer</b>Here is what the law says, in simple words, with the sections to read.</div><div class="bub u">Explain in Tamil</div><div class="bub a"><b>AI Lawyer</b>சரி, எளிமையா சொல்றேன்…</div></div></div>`;
+document.getElementById('projs').innerHTML=projs.map(p=>p.big?`<article class="proj big"><span class="stamp">IN DEVELOPMENT</span><div class="info"><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="more" href="${esc(p.url)}">${esc(p.link)} →</a></div>${phone}</article>`:`<article class="proj">${mk[p.k]||''}<h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><a class="more" href="${esc(p.url)}">${esc(p.link)} →</a></article>`).join('');
+document.getElementById('projs').insertAdjacentHTML('afterend','<p style="font-size:13px;color:var(--soft);margin:12px 0 0">Project visuals are illustrations, not screenshots.</p>');
 const stack=[['AI & data','Python, Pandas, NumPy, Scikit-learn, TensorFlow/Keras, XGBoost, Generative AI'],['Web','Next.js, React, Node.js, TypeScript, Tailwind, Flask, SQLAlchemy'],['Zoho','Zoho Creator, Books, CRM, Deluge'],['Cloud & tools','Docker, AWS, Power BI, SQL, Git, API integration']];
 document.getElementById('stack').innerHTML=stack.map(([n,v])=>`<div class="bar"><label>${esc(n)}</label><span>${esc(v)}</span></div>`).join('');
 document.getElementById('dchips').innerHTML=['Photoshop','Illustrator','CorelDRAW','Premiere Pro','After Effects','Colour grading'].map(s=>`<span>${esc(s)}</span>`).join('');
